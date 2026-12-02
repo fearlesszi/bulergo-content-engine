@@ -1,0 +1,25 @@
+platform:
+  name: "小红书"
+  official_creator_url: "https://creator.xiaohongshu.com/"
+  official_site_url: "https://www.xiaohongshu.com/"
+  official_open_platform_url: "https://open.xiaohongshu.com/"
+  official_learning_center_url: "https://school.xiaohongshu.com/"
+  publishing:
+    use_normal_authenticated_ui_only: true
+    explicit_confirmation_required_each_post: true
+    stop_for_captcha_or_identity_check: true
+    verify_submission_before_recording_success: true
+    no_blind_retry: true
+  prohibited_automation:
+    - likes
+    - comments
+    - replies
+    - follows
+    - unfollows
+    - direct_messages
+    - group_actions
+    - engagement_bait
+    - impersonated_conversations
+  disclosure:
+    obey_current_platform_rules: true
+    never_evade_required_ai_disclosure: true

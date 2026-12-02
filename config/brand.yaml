@@ -1,0 +1,15 @@
+brand:
+  name: Bulergo
+  platform: Xiaohongshu
+  language: zh-CN
+  author_credit: "子正 · Fearless Zi"
+  editorial_positioning: "女性内裤与贴身衣物的知识型内容"
+  audience: "关注女性内裤、贴身衣物、面料、版型、工艺与穿着体验的消费者"
+  logo_assets:
+    dark: "assets/brand/bulergo-b.png"
+    light: "assets/brand/bulergo-w.png"
+    optional: true
+  visual_defaults:
+    aspect_ratio: "3:4"
+    preferred_image_count: 2
+    style: "minimal, accurate, tactile, premium editorial product photography"

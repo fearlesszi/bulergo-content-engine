@@ -1,0 +1,118 @@
+[
+  {
+    "id": "BUL-001",
+    "title": "内衣手洗，过纯日子",
+    "subject": "内衣手洗与洗护",
+    "knowledge_points": [
+      "手洗",
+      "清洁方式",
+      "洗护习惯"
+    ],
+    "terms": [],
+    "status": "completed",
+    "exclude_future_angles": [
+      "内裤手洗步骤",
+      "内衣清洁基础指南"
+    ]
+  },
+  {
+    "id": "BUL-002",
+    "title": "告别VPL！站内能直接下单的无痕内裤合集",
+    "subject": "无痕内裤商品合集与VPL",
+    "knowledge_points": [
+      "VPL",
+      "无痕内裤选购",
+      "商品合集"
+    ],
+    "terms": [
+      "VPL"
+    ],
+    "status": "completed",
+    "exclude_future_angles": [
+      "无痕内裤商品盘点",
+      "以VPL为核心的带货合集"
+    ]
+  },
+  {
+    "id": "BUL-003",
+    "title": "这种面料为什么舒服？",
+    "subject": "面料特性与舒适度",
+    "knowledge_points": [
+      "面料与舒适度关系",
+      "材料知识"
+    ],
+    "terms": [],
+    "status": "completed",
+    "exclude_future_angles": [
+      "泛泛讨论某种面料是否舒服",
+      "面料舒适度基础科普"
+    ]
+  },
+  {
+    "id": "BUL-004",
+    "title": "女生到底要多少款内裤？",
+    "subject": "女性内裤数量与日常需求",
+    "knowledge_points": [
+      "内裤数量",
+      "衣橱配置",
+      "使用场景"
+    ],
+    "terms": [],
+    "status": "completed",
+    "exclude_future_angles": [
+      "女性需要多少条内裤",
+      "按场景配置内裤数量"
+    ]
+  },
+  {
+    "id": "BUL-005",
+    "title": "Picot Elastic",
+    "subject": "内衣弹力花边术语",
+    "knowledge_points": [
+      "弹力花边结构与名称"
+    ],
+    "terms": [
+      "Picot Elastic"
+    ],
+    "status": "completed",
+    "exclude_future_angles": [
+      "Picot Elastic术语解释",
+      "弹力花边基础名词卡"
+    ]
+  },
+  {
+    "id": "BUL-006",
+    "title": "Gusset（裆片）",
+    "subject": "内裤裆片结构",
+    "knowledge_points": [
+      "裆片结构",
+      "裆部拼接布料"
+    ],
+    "terms": [
+      "Gusset"
+    ],
+    "status": "completed",
+    "exclude_future_angles": [
+      "Gusset基础术语",
+      "内裤裆片是什么"
+    ]
+  },
+  {
+    "id": "BUL-007",
+    "title": "无痕内裤为什么会卷边？",
+    "subject": "无痕内裤裤腿卷边",
+    "knowledge_points": [
+      "裤腿卷边现象",
+      "版型",
+      "尺码",
+      "弹性",
+      "边缘结构"
+    ],
+    "terms": [],
+    "status": "completed",
+    "exclude_future_angles": [
+      "无痕内裤裤腿卷边原因",
+      "同一卷边问题的换标题解释"
+    ]
+  }
+]

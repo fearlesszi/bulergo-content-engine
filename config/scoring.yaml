@@ -1,0 +1,13 @@
+topic_scoring:
+  weights:
+    underwear_relevance: 0.30
+    target_audience_interest: 0.25
+    trend_momentum: 0.20
+    knowledge_gap: 0.15
+    commercial_relevance: 0.10
+  note: "内部编辑优先级模型，不代表或推测平台推荐算法。"
+  score_range: "0-10"
+  decision_guidance:
+    - "先过历史排重和事实可证性，再评分。"
+    - "高热度但低相关性的热点不得强行蹭。"
+    - "商业相关性不得压过知识价值和准确性。"

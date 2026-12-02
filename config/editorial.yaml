@@ -1,0 +1,25 @@
+editorial:
+  formula: "熟悉的东西 + 陌生的知识 + 好奇心问题 + 专业解释"
+  content_pillars:
+    - garment_construction
+    - textile_fibers_and_fabrics
+    - manufacturing_processes
+    - fit_and_wearing_experience
+    - product_quality_literacy
+    - terminology_and_misconceptions
+  default_package:
+    title_alternatives: 2
+    image_count: 2
+    image_aspect_ratio: "3:4"
+    include_internal_sources: true
+    include_reader_question: true
+  voice:
+    - "准确、清楚、自然"
+    - "有好奇心但不制造焦虑"
+    - "不夸大，不虚构亲身体验"
+    - "不写空泛营销话术"
+  exclusions:
+    avoid_body_shaming: true
+    avoid_medical_promises: true
+    avoid_fake_testimonials: true
+    avoid_unverified_universal_claims: true
